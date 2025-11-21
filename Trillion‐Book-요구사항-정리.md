@@ -1,24 +1,21 @@
 # BookStore 요구사항 정리
 
 ## 도서
-
 - 모든 도서는 반드시 하나 이상의 카테고리에 속함(최대 10개)
 - 카테고리 depth 최소 2단계  ex) It모바일 > 웹사이트 > HTML/JavaScript
 
-### 포장 
+포장 
 - 포장이 불가능한 도서도 있다
 
-### ISBN
-
+ISBN
 - [[https://ko.wikipedia.org/wiki/위키백과:ISBN](https://ko.wikipedia.org/wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:ISBN)](https://ko.wikipedia.org/wiki/%EC%9C%84%ED%82%A4%EB%B0%B1%EA%B3%BC:ISBN)
 
-### 가격
-
-- 정가와 판매가 등록 가능, 정가 대비 판매가 할인율 노출
-tag
-- 검색에 이용됨
-좋아요
-- 선택된 도서 사용자 MyPage에서 확인
+- 가격
+    - 정가와 판매가 등록 가능, 정가 대비 판매가 할인율 노출
+- tag
+    - 검색에 이용됨
+- 좋아요
+    - 선택된 도서 사용자 MyPage에서 확인
 ! 기초데이터 제공
 
 ## 회원
