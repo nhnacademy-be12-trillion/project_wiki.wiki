@@ -2,7 +2,7 @@
 1.1. 초기 설계 (Legacy Design)
 초기 아키텍처는 데이터의 영속성(Persistence) 필요 유무에 따라 저장소를 단순 이원화하였다
 
-회원 (Member): 데이터 보존이 필수적이므로 RDBMS (MySQL)만 사용.`\n`
+회원 (Member): 데이터 보존이 필수적이므로 RDBMS (MySQL)만 사용.
 비회원 (Guest): 휘발성 데이터이므로 In-Memory DB (Redis)만 사용.
 
 1.2. 문제점 발견 (Bottleneck Analysis)
