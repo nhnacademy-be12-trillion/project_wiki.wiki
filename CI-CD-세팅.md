@@ -10,7 +10,7 @@ Spring Cloud [환경구성 자료](https://github.com/nhnacademy-bootcamp/projec
 
 
 
-## 프로젝트 인프라 세팅 흐름
+## 프로젝트 인프라 우리 프로젝트 흐름
 SSH 서버 세팅 -> nginx conf 세팅 -> 도메인-CloudFlare SSL 적용 -> .jar 직접실행 스크립트 -> eureka 클라우드 세팅
 -> 도커 세팅 -> 깃허브 패키지 레지스트리 등록
 
@@ -155,7 +155,7 @@ networks:
 
 
 ###Docker-compose.yml 파일 전송
-보통 eureka, config 등 최초로 실행되는 파일에 단일로 존재해야함 msa에는 작성x
+보통 eureka, config 등 최초로 실행되는 파일에 단일로 존재해야함 msa에는 작성하지 않는다.
 ~~~
       - name: Transfer docker-compose.yml
         uses: appleboy/scp-action@v0.1.7
@@ -167,4 +167,9 @@ networks:
           source: "docker-compose.yml"
           target: "${{ env.DEPLOY_DIR }}"
 ~~~
---수정중--
+
+
+###CI/CD 작업 흐름도
+Dockerfile -> docker-compose.yml-> github workflow
+- Dockerfile : 이미지 운영체제 세팅, 작업폴더 지정, 파일 복제, 실행 커맨드
+- docker-compose : 오케스트레이션, 각 docker image 별 실행 조건을 지정
