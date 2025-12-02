@@ -70,3 +70,5 @@ chat:
 [참고자료](https://goddaehee.tistory.com/373)
 
 [공식문서](https://developers.google.com/gemini-code-assist/docs/set-up-code-assist-github?hl=ko)
+
+[사용예시](https://github.com/nhnacademy-be12-trillion/order/pull/13)
