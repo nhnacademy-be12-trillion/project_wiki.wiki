@@ -173,3 +173,27 @@ networks:
 Dockerfile -> docker-compose.yml-> github workflow
 - Dockerfile : 이미지 운영체제 세팅, 작업폴더 지정, 파일 복제, 실행 커맨드
 - docker-compose : 오케스트레이션, 각 docker image 별 실행 조건을 지정
+
+
+
+
+
+## 헬스 체크 이후 서버 업데이트 로직(추후 추가 논의)
+
+echo "Peer 1 Health Check 대기 시작 (최대 $((MAX_RETRIES * DELAY))초)"
+for i in $(seq 1 $MAX_RETRIES); do
+    STATUS=$(curl -s -o /dev/null -w "%{http_code}" ${HEALTH_URL})
+    if [ "$STATUS" -eq 200 ]; then
+        echo "✅ Peer 1 Health Check 성공! (${STATUS})"
+        break
+    else
+        echo "❌ Peer 1 Health Check 실패 (상태 코드: ${STATUS}). ${DELAY}초 후 재시도 ($i/$MAX_RETRIES)"
+        sleep $DELAY
+    fi
+
+    if [ $i -eq $MAX_RETRIES ]; then
+        echo "🚨 Peer 1 Health Check 최대 재시도 횟수 초과. 배포 실패!"
+        docker compose logs ${SERVICE_NAME_1}
+        exit 1
+    fi
+done
