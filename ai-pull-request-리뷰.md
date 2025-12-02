@@ -3,6 +3,12 @@
 
 공식문서보고 설정바꿀 수 있으니, 알아서 입맛에 맞게 변경.
 
+아마 기본으로 coderabbit 가입하면 따로 설정파일 안해도 되는 것같음.
+
+[예시](https://github.com/nhnacademy-be12-trillion/coupon/pull/1)
+
+
+
 [공식문서](https://docs.coderabbit.ai/reference/configuration#reference)
 
 ### ai 추천 설정 파일
