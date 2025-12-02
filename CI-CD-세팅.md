@@ -179,7 +179,7 @@ Dockerfile -> docker-compose.yml-> github workflow
 
 
 ## 헬스 체크 이후 서버 업데이트 로직(추후 추가 논의)
-
+~~~
 echo "Peer 1 Health Check 대기 시작 (최대 $((MAX_RETRIES * DELAY))초)"
 for i in $(seq 1 $MAX_RETRIES); do
     STATUS=$(curl -s -o /dev/null -w "%{http_code}" ${HEALTH_URL})
@@ -197,3 +197,4 @@ for i in $(seq 1 $MAX_RETRIES); do
         exit 1
     fi
 done
+~~~
