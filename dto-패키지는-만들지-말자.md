@@ -35,7 +35,7 @@ controller
 
 쓸데없는 의존과 임포트가 생기지 않는 덤이다.
 
-## 요도리 있게 패키징하기
+## 유도리 있게 패키징하기
 ~~~
 controller
  - XXXcontroller
