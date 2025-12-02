@@ -61,3 +61,11 @@ chat:
 
 ## 제미나이 코드 어시스트
 
+자동으로 pullrequest 을 읽을수도 있고, 
+
+설정도 할 수 있음.
+
+아님 pull request에 
+
+[참고자료](https://goddaehee.tistory.com/373)
+[공식문서](https://developers.google.com/gemini-code-assist/docs/set-up-code-assist-github?hl=ko)
