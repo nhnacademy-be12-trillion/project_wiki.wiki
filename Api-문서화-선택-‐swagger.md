@@ -44,7 +44,7 @@ swagger 쓰기로 함.
 인터페이스를 사용하면 나름 api문서랑 코드구현과 분리할 수 있었다.
 [예시](https://github.com/woowacourse-teams/2025-coffee-shout/blob/be/dev/backend/src/main/java/coffeeshout/room/ui/RoomApi.java)
 
-이렇게 인터페이스를 구현하고, 구현체를 컨트롤러에 매핑하면 됨.
+이렇게 인터페이스를 구현하고, 구현체를 따로 만들면 됨. 
 
 ## swagger를 쓰기로 함.
 
