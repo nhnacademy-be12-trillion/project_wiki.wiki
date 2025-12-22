@@ -13,6 +13,7 @@
  \\아래 명령어는 서비스명 추가로 입력하면 여러대 서비스를 동시에 시작하고 삭제하는 작업 가능
 컨테이너 시작 : docker compose up -d {서비스명}
  * -d 명령어를 붙이지 않으면 도커 컨테이너에 진입하게됨
+
 컨테이너 1개 삭제 : docker compose down {서비스명}
 컨테이너 재시작(config repo 변경 등) : docker compose restart {서비스명}
 
