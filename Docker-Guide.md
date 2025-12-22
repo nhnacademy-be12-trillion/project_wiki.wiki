@@ -1,6 +1,7 @@
 도커 실행 명령어
 
 터미널 - ssh -p 8822 be12-team1@s2.java21.net 입력
+
 패스워드: 7Z(rQe48hSvbYpdw
 
 위치: msa-project
