@@ -1,21 +1,47 @@
 도커 실행 명령어
 위치: msa-project
-~~~
  * 해당 위치가 아니면 docker compose 명령어가 입력되지 않음
 
-서비스에 설정된 목록 확인 가능 : docker compose config
-현재 떠있는 컨테이너 모두 보기 : docker compose ps -a
+~~~
+docker compose config
+
+서비스에 설정된 목록 확인 가능
+~~~
+
+~~~
+docker compose ps -a
+
+현재 떠있는 컨테이너 모두 보기 
  * 현재 서비스 상태 간략히 확인가능
+~~~
 
-컨테이너 1개 로그 보기 : docker compose logs {서비스명}
+~~~
+docker compose logs {서비스명}
+
+컨테이너 1개 로그 보기
  * 스프링 로그 그대로 볼 수 있음
+~~~
 
- \\아래 명령어는 서비스명 추가로 입력하면 여러대 서비스를 동시에 시작하고 삭제하는 작업 가능
-컨테이너 시작 : docker compose up -d {서비스명}
+
+### 아래 명령어는 서비스명 추가로 입력하면 여러대 서비스를 동시에 시작하고 삭제하는 작업 가능
+~~~
+docker compose up -d {서비스명}
+
+컨테이너 시작
  * -d 명령어를 붙이지 않으면 도커 컨테이너에 진입하게됨
+~~~
 
-컨테이너 1개 삭제 : docker compose down {서비스명}
-컨테이너 재시작(config repo 변경 등) : docker compose restart {서비스명}
+~~~
+docker compose down {서비스명}
+
+컨테이너 1개 삭제
+~~~
+
+~~~
+docker compose restart {서비스명}
+
+컨테이너 재시작(config repo 변경 등)
+~~~
 
 
 각 서비스에 입력할 설정 파일 키 확인
