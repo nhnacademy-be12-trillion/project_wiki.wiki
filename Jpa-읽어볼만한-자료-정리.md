@@ -1,5 +1,6 @@
 ## Jpa
 [영속성컨텍스트](https://ttl-blog.tistory.com/108)
+
 [영속성컨텍스트 생명주기](https://ttl-blog.tistory.com/109)
 - 영속성 컨택스트와 생명주기가 jpa의 핵심이라고 봐도 무방
 - 암기 추천
