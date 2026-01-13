@@ -6,10 +6,15 @@
 링크사진이 틀림. Managed에서 Detached 갈때는 detach(),clear(),close()
 
 [save()시 식별방법](https://ttl-blog.tistory.com/807)
+
 [persistable 인터페이스](https://ttl-blog.tistory.com/852)
+
 [레이지로딩시 필드 null](https://ttl-blog.tistory.com/277)
+
 [jpa에서 프록시](https://ttl-blog.tistory.com/136)
+
 [jpa 예외](https://ttl-blog.tistory.com/212)
+
 [osiv](https://ttl-blog.tistory.com/183)
 
 ### jpaRepostory 종류
@@ -38,12 +43,12 @@ JpaBaseConfiguration에서 JpaWebConfiguration에서 OEIVInterceptor가 등록�
 ### eager,lazy관련
 eager일때는 진짜 객체로 매핑됨.
 lazy일때는 빈 객체 껍 대기를 매핑시켜줌.
-까보면, BytyeBuddyInterceptor 와 나머지는 다 널임.
+까보면, ByteBuddyInterceptor 와 나머지는 다 널임.
 - 그래서 필드를 호출하면, null임.
 - 메소드를 호출하면, 초기화되어 값을 조회하여 값이 나옴.
 
 
-##트랜잭션
+## 트랜잭션
 [JDKPROXY과CGLIB](https://www.youtube.com/watch?v=MFckVKrJLRQ)
 
 [스프링 트랜잭션에 대한 전반적인 개요](https://www.youtube.com/watch?v=cc4M-GS9DoY)
