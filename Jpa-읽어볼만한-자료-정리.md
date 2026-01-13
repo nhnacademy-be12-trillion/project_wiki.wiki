@@ -53,7 +53,7 @@ lazy일때는 빈 객체 껍 대기를 매핑시켜줌.
 [JDKPROXY과CGLIB](https://www.youtube.com/watch?v=MFckVKrJLRQ)
 
 [스프링 트랜잭션에 대한 전반적인 개요](https://www.youtube.com/watch?v=cc4M-GS9DoY)
-- 적당히 깊고 얇아서 추천.
+- 적당히 깊고 얇아서 추천. jdbc을 추상화하지만, jpa와 어차피 인터페이스로 의존하기에 상세구현은 달라도 호출은 차이없음.
 
 @EnableTransactionManagement
 - 이 어노테이션으로 트랜잭션 어노테이션 작동하게 됨.
